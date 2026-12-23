@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Teja 🌻</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    color: white;
+}
+
+/* COMMON PAGE SETTINGS */
+
+.page {
+    min-height: 100vh;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 15px;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.page.active {
+    display: flex;
+    animation: fade 1s ease;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PAGE 1 BACKGROUND */
+
+#page1 {
+    background-image:
+    linear-gradient(
+        rgba(36,43,53,0.25),
+        rgba(28,42,39,0.65)
+    ),
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1600");
+}
+
+/* PAGE 2 DIFFERENT BACKGROUND */
+
+#page2 {
+    background-image:
+    linear-gradient(
+        rgba(14,48,35,0.35),
+        rgba(12,38,27,0.75)
+    ),
+    url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=1600");
+}
+
+/* CONTENT CARD */
+
+.card {
+    width: 95%;
+    max-width: 760px;
+    padding: 35px 25px;
+    background: rgba(22,45,36,0.72);
+    backdrop-filter: blur(9px);
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 65px);
+    color: #ffe5aa;
+    margin-bottom: 25px;
+    text-shadow: 2px 3px 12px #26392e;
+}
+
+h2 {
+    font-size: 27px;
+    color: #ffe5aa;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin: 15px 0;
+}
+
+.subtitle {
+    color: #f7dcaa;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.decoration {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+/* BUTTONS */
+
+button {
+    background: #bc8747;
+    color: white;
+    padding: 14px 30px;
+    border: 1px solid #ffe3ad;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 18px 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #875a2c;
+    transform: scale(1.08);
+}
+
+/* QUOTES */
+
+.quote {
+    padding: 18px;
+    margin: 16px 0;
+    background: rgba(255,255,255,0.12);
+    border-left: 3px solid #e8c38b;
+    border-radius: 9px;
+    font-size: 18px;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+.footer {
+    margin-top: 25px;
+    color: #ffe5aa;
+    letter-spacing: 2px;
+}
+
+/* FLOATING FLOWERS */
+
+.floating {
+    position: fixed;
+    bottom: -35px;
+    pointer-events: none;
+    animation: float 8s linear forwards;
+    z-index: 5;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 : SUNSET PAINTING -->
+
+<section class="page active" id="page1">
+
+    <div class="decoration">🌄 🌻 🦋</div>
+
+    <div class="subtitle">
+        A DAY AS BEAUTIFUL AS YOU
+    </div>
+
+    <h1>Happy Birthday<br>Teja!</h1>
+
+    <div class="card">
+
+        <h2>Welcome To Your Special Day ✨</h2>
+
+        <p>
+            Just like the golden sun brightens the sky,
+            may your life always shine with happiness,
+            success and beautiful memories.
+        </p>
+
+        <p>
+            Today is a celebration of a wonderful soul,
+            a beautiful smile and a person who makes
+            life a little more special.
+        </p>
+
+        <p>
+            You deserve all the happiness in the world.
+            May this year bring you countless reasons
+            to smile.
+        </p>
+
+        <h2>🌷 A Special Surprise Awaits You 🌷</h2>
+
+        <button onclick="showPage(2)">
+            Open Your Birthday Letter 🎁
+        </button>
+
+    </div>
+
+    <div class="footer">
+        A LITTLE SURPRISE FOR MY SISTER
+    </div>
+
+</section>
+
+
+<!-- PAGE 2 : FOREST PAINTING -->
+
+<section class="page" id="page2">
+
+    <div class="decoration">🌿 🌸 🦋</div>
+
+    <div class="subtitle">
+        A MESSAGE FROM MY HEART
+    </div>
+
+    <h1>Dear Teja</h1>
+
+    <div class="card">
+
+        <h2>My Precious Sister ❤️</h2>
+
+        <p>
+            Having you as my sister is one of the
+            greatest blessings of my life.
+            You are not just a sister, but also
+            a beautiful part of my story.
+        </p>
+
+        <p>
+            From silly fights to endless laughter,
+            from little arguments to unforgettable memories,
+            every moment with you is special.
+        </p>
+
+        <p>
+            I may not express it every day,
+            but I am truly grateful to have you.
+            You are someone I will always care for
+            and cherish.
+        </p>
+
+        <div class="quote">
+            "A sister is a forever friend whose place
+            can never be taken by anyone else."
+        </div>
+
+        <div class="quote">
+            "Some blessings come in the form of people.
+            For me, one of those blessings is you."
+        </div>
+
+        <div class="quote">
+            "No matter how many seasons change,
+            I will stay in ur lows
+            forever strong side for uhh."
+        </div>
+
+        <h2>🌻 My Birthday Wishes For You 🌻</h2>
+
+        <p>
+            May every dream in your heart become reality.
+            May your hard work bring you great success.
+            May your journey be filled with happiness,
+            peace and wonderful opportunities.
+        </p>
+
+        <h2>🎂 HAPPY BIRTHDAY, TEJA! 🎂</h2>
+
+        <h2>Forever Blessed To Have You As My Sister!</h2>
+
+        <p>
+            ahhh apudu vachavv asalu ninuuu
+             im a big fan of ur words and slag. 
+        </p>
+
+        <p>  BY ANVESH 
+        </p>
+
+        <button onclick="showPage(1)">
+            ↩ Back To Beginning
+        </button>
+
+    </div>
+
+</section>
+
+
+<script>
+
+// PAGE NAVIGATION
+
+function showPage(number) {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    document.getElementById("page" + number)
+        .classList.add("active");
+
+    window.scrollTo(0, 0);
+}
+
+
+// FLOATING NATURE ANIMATION
+
+function createNature() {
+
+    const items = ["🌸", "🌼", "🍃", "🦋", "✨"];
+
+    const element = document.createElement("div");
+
+    element.className = "floating";
+
+    element.innerHTML =
+        items[Math.floor(Math.random() * items.length)];
+
+    element.style.left = Math.random() * 100 + "vw";
+    element.style.fontSize =
+        (18 + Math.random() * 18) + "px";
+
+    document.body.appendChild(element);
+
+    setTimeout(() => element.remove(), 8000);
+}
+
+setInterval(createNature, 700);
+
+</script>
+
+</body>
+</html>
